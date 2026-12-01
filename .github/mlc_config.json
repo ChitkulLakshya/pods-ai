@@ -1,7 +1,13 @@
 {
   "ignorePatterns": [
     {
-      "pattern": "^https?://localhost"
+      "pattern": "^https?://localhost(?=[:/?#]|$)"
+    }
+  ],
+  "replacementPatterns": [
+    {
+      "pattern": "^/(?!/)",
+      "replacement": "{{BASEURL}}/"
     }
   ],
   "retryOn429": true,
